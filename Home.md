@@ -6,4 +6,5 @@ Welcome to the FinesSE wiki!
 * **[[Workflow commands|Workflow-commands]]**
 * **[[Selenium Locators|Selenium-locators]]**
 * **[[Selenium Commands|Selenium-commands]]**
+* **[[Visual Regression Assertions|Visual-regression-assertions]]**
 * **[[Visual Regression Commands|Visual-regression-commands]]**
