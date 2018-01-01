@@ -1,5 +1,7 @@
 Welcome to the FinesSE wiki!
 
+[[Download version 1.0 |https://github.com/MirekVales/FinesSE/releases/tag/v1.0.0]]
+
 * **[[Installation|Installation]]**
 * **[[Invocation from FitNesse|Invocation-from-FitNesse]]**
 * **[[Runner Execution|Runner-execution]]**
