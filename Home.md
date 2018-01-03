@@ -1,10 +1,16 @@
 Welcome to the FinesSE wiki!
 
+## Available Releases
+
 [[Download version 1.0 |https://github.com/MirekVales/FinesSE/releases/tag/v1.0.0]]
 
-* **[[Installation|Installation]]**
-* **[[Invocation from FitNesse|Invocation-from-FitNesse]]**
-* **[[Runner Execution|Runner-execution]]**
+## Use Cases
+
+* **[[FinesSE as Stand-alone Processor|Runner-execution]]**
+* **[[FinesSE as FitNesse Plugin|Invocation-from-FitNesse]]**
+
+## Features
+
 * **[[Workflow Commands|Workflow-commands]]**
 * **[[Selenium Locators|Selenium-locators]]**
 * **[[Selenium Commands|Selenium-commands]]**
