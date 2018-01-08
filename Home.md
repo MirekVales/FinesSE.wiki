@@ -2,7 +2,7 @@ Welcome to the FinesSE wiki!
 
 ## Available Releases
 
-[[Download version 1.0 |https://github.com/MirekVales/FinesSE/releases/tag/v1.0.0]]
+[[Download current version |https://github.com/MirekVales/FinesSE/releases]]
 
 ## Use Cases
 
