@@ -13,6 +13,7 @@ FinesSE may be integrated into a FitNesse instance as an extension. FinesSE fixt
 !path _(FinesSE folder)_\\*.dll 
 ### 5. Set up default web driver
 Download and place a chosen web driver into a FinesSE folder
+
 Use a FinesSE configuration file to set this web driver as default 
 ### 6. Write tests with FinesSE
 !| script                 |SE                                    |  
