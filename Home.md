@@ -18,3 +18,4 @@ Welcome to the FinesSE wiki!
 * **[[Visual Regression Commands|Visual-regression-commands]]**
 * **[[Test Report Commands|Test-report-commands]]**
 * **[[Comparison Commands|Comparison-commands]]**
+* **[[SoapUI Runner|SoapUI-runner]]**
