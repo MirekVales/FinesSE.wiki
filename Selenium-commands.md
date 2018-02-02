@@ -4,6 +4,9 @@ Performs a mouse click on located element(s)
 ### ClickAt _locator_, _offset_
 Performs a mouse click on located element(s) with a given offset  
 
+### Count _locator_
+Returns number of located elements  
+
 ### Deselect _locator_, _optionLocator_
 Deselects option for a located element  
 Option may be located using index, label, or value  
