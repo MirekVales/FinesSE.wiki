@@ -26,3 +26,6 @@ Asserts the value 1 is smaller than the value 2
 
 ### SmallerThanOrEqual _value1_, _value2_
 Asserts the value 1 is smaller than or equal the value 2
+
+### XPathElementValueEquals _xml_, _XPath_, _value_
+Asserts the value is equal to a value of element located by an XPath in an xml  
