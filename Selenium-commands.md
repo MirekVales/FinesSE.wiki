@@ -1,3 +1,6 @@
+### CaptureEntirePageScreenshot _path_
+Takes a screenshot of the current page and writes it to a given path
+
 ### Click _locator_
 Performs a mouse click on located element(s)  
 
@@ -36,8 +39,17 @@ Returns all cookies of the current browser instance
 ### GetCookieNamed _name_
 Returns detail for a cookie with a given name  
 
+### GetCurrentUrl
+Returns the current page's url 
+
+### GetPageSource
+Returns the current page's source code  
+
 ### GetText _locator_
 Returns a text value of located element  
+
+### GetTitle
+Returns the current page's title 
 
 ### Highlight _locator_
 Changes a located element's background color to yellow  
@@ -73,6 +85,9 @@ E.g. index=0
 
 ### SetBrowser _browser_
 Sets browser type
+
+### SetPageLoadTimeout _timeoutInMs_
+Sets a maximum amount of time the driver waits for a page to load
 
 ### SetZoom _zoomLevel_
 Sets zoom level  
