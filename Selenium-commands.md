@@ -1,5 +1,11 @@
+### Back
+Navigates browser to a previous page (if any) 
+
 ### CaptureEntirePageScreenshot _path_
 Takes a screenshot of the current page and writes it to a given path
+
+### Clear _locator_
+Clears a value of located element(s)  
 
 ### Click _locator_
 Performs a mouse click on located element(s)  
@@ -33,17 +39,38 @@ Executes a javascript in the current browser instance
 ### Focus _locator_
 Moves focus on located element  
 
+### Forward
+Navigates browser back to a next page (if any) 
+
+### GetAttribute _locator_, _attributeName_
+Returns a located element's attribute value
+
 ### GetCookies
 Returns all cookies of the current browser instance  
 
 ### GetCookieNamed _name_
 Returns detail for a cookie with a given name  
 
+### GetCssValue _locator_, _propertyName_
+Returns a located element's css property value
+
 ### GetCurrentUrl
 Returns the current page's url 
 
+### GetElementHeight _locator_
+Returns a located element's height in pixels
+
+### GetElementSource _locator_
+Returns a located element's source code
+
+### GetElementWidth _locator_
+Returns a located element's width in pixels
+
 ### GetPageSource
 Returns the current page's source code  
+
+### GetTagName _locator_
+Returns a located element's tag name
 
 ### GetText _locator_
 Returns a text value of located element  
@@ -78,6 +105,9 @@ Freezes processing for a given number of milliseconds
 ### Refresh
 Refreshes the current page  
 
+### SavePageSource _path_
+Saves the current page's source code to a file
+
 ### Select _locator_, _optionLocator_
 Selects option for a located element  
 Option may be located using index, label, or value  
@@ -86,11 +116,17 @@ E.g. index=0
 ### SetBrowser _browser_
 Sets browser type
 
+### SetImplicitWait _timeoutInMs_
+Sets a maximum amount of time the driver tries to locate an element before throwing an exception
+
 ### SetPageLoadTimeout _timeoutInMs_
 Sets a maximum amount of time the driver waits for a page to load
 
 ### SetZoom _zoomLevel_
 Sets zoom level  
+
+### Submit _locator_
+Submit a located element that is a form
 
 ### Type _locator_, _value_
 Sets a located element's value  
