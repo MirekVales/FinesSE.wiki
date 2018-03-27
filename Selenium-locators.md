@@ -42,9 +42,3 @@ xpath=//html/body/div
 ## Locator Modifiers
 Locator behavior may be changed by an optional modifier that prefixes the actual locator.  
 (?[modifier])[locator body]
-### W - Wait for element existence (?w=[number of milliseconds])
-Allows to specify a maximum amount of time the engine keeps trying to locate an element.  
-This may be beneficial when an element creation is delayed. 
-
-Example:  
-(?w=2000)css=.button  
