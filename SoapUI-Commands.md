@@ -1,6 +1,6 @@
 Following commands allow to integrate FinesSE with test suites defined in SoapUI. Test results are automatically appended to the test report that may be enabled optionally. 
 
-### GetSoapUICaseResult _a suite name_, _a case name_
+### GetSoapUICaseResponse _a suite name_, _a case name_
 Returns a received xml result for an executed case from a suite. The execution must be run before, otherwise the result is not found  
 
 ### RunSoapUISuite _a path to SoapUI project file_, _a suite name_
