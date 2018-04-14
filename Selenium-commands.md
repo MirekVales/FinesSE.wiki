@@ -134,6 +134,9 @@ Sets a located element's value
 ### TypeKeys _locator_, _keys_
 Simulates keyboard presses on a located element  
 
+### TypeKeysLikeHuman locator_, _keys_
+Simulates keyboard presses on a located element, random delays between each key press are generated
+
 ### VerifyText _locator_, _pattern_
 Throws an exception if a located element's text does not match a given pattern  
 
