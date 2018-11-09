@@ -1,7 +1,7 @@
 ### Soap_AddHeader _name_, _value_
 Configures a header to send when invoking a SOAP service
 
-### Soap_GetMessage _envelope id, _message id_
+### Soap_GetMessage _envelope id_, _message id_
 Returns a full SOAP message constructed using a given envelope and payload
 
 ### Soap_GetResponse _response id_
@@ -25,7 +25,7 @@ Configures credentials to use when sending a SOAP request
 ### Soap_SetEncoding _encoding_
 Configures an encoding to use
 
-### Soap_SetEnvelope _envelope XML_, envelope id_
+### Soap_SetEnvelope _envelope XML_, _envelope id_
 Defines an envelope with a given id and a given XML content (an expression ${=content} is used to specify a place where a message is placed when constructin a complete SOAP message)
 
 ### Soap_SetMessage _message XML_, _message id_
