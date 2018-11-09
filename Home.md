@@ -14,6 +14,8 @@ Welcome to the FinesSE wiki!
 * **[[Workflow Commands|Workflow-commands]]**
 * **[[Selenium Locators|Selenium-locators]]**
 * **[[Selenium Commands|Selenium-commands]]**
+* **[[Soap Commands|Soap-commands]]**
+* **[[Soap Assertions|Soap-assertions]]**
 * **[[Visual Regression Assertions|Visual-regression-assertions]]**
 * **[[Visual Regression Commands|Visual-regression-commands]]**
 * **[[Test Report Commands|Test-report-commands]]**
